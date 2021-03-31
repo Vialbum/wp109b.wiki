@@ -57,3 +57,16 @@
 </body>
 </html>
 ```
+## 段落(不空白不換行 空白要寫&npsb;)
+```
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>This is a paragraph.</p>
+<p>This is a paragraph.</p>
+<p>This is a &npsb&npsb&npsb&npsb paragraph.</p>
+
+</body>
+</html>
+```
