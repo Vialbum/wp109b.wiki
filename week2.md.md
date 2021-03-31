@@ -15,7 +15,7 @@
 </body>
 </html>
 ```
-## style
+## style 色彩編碼紅綠藍
 
 ```
 <!DOCTYPE html>
