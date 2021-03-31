@@ -44,3 +44,16 @@
 </body>
 </html>
 ```
+## 標頭及字體大小調整
+```
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1 style="font-size:70px;">Heading 1</h1>
+
+<p>You can change the size of a heading with the style attribute, using the font-size property.</p>
+
+</body>
+</html>
+```
