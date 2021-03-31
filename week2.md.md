@@ -57,7 +57,7 @@
 </body>
 </html>
 ```
-## 段落(不空白不換行 空白要寫&nbsp;)
+## 段落(不空白不換行 空白要寫&nbsp ;)
 ```
 <!DOCTYPE html>
 <html>
