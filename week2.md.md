@@ -90,3 +90,14 @@
 </body>
 </html>
 ```
+##強制換行(建議加/)
+```
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>This is<br/>a paragraph<br/>with line breaks.</p>
+
+</body>
+</html>
+```
