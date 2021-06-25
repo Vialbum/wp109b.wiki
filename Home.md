@@ -1,16 +1,16 @@
 # 我的網頁設計課程筆記
 
-* [第一週](week1.md)
-* [第二週](week2.md)
-* [第三週](week3.md)
-* [第四週](week4.md)
-* [第五週](week5.md)
+* [第一週](week1.md) 2月26日[課程直播](https://www.facebook.com/groups/ccccourse/posts/528498778120438)
+* [第二週](week2.md) 3月5日[課程直播](https://www.facebook.com/groups/ccccourse/posts/532929797677336/)
+* [第三週](week3.md) 3月12日[課程直播](https://www.facebook.com/groups/ccccourse/posts/537309870572662/)
+* [第四週](week4.md) 3月19日[課程直播](https://www.facebook.com/groups/ccccourse/posts/541659886804327/)
+* [第五週](week5.md) 3月26日[課程直播](https://www.facebook.com/groups/ccccourse/posts/545952456375070/)
 * [第六週]假日
 * [第七週]假日
-* [第八週](week8.md)
-* [第九週](week9.md)
-* [第十週](week10.md)
-* [第十一週](week11.md)
-* [第十二週](week12.md)
-* [第十三週](week13.md)
-* [第十四週](week14.md)
+* [第八週](week8.md) 4月16日[課程直播](https://www.facebook.com/groups/ccccourse/posts/558875595082756/)
+* [第九週](week9.md) 4月23日[課程直播](https://www.facebook.com/groups/ccccourse/posts/563571497946499/)
+* [第十週](week10.md) 4月30日[課程直播](https://www.facebook.com/groups/ccccourse/posts/567915367512112/)
+* [第十一週](week11.md) 5月7日[課程直播](https://www.facebook.com/groups/ccccourse/posts/572265803743735/)
+* [第十二週](week12.md) 5月14日[課程直播P1](https://www.facebook.com/groups/ccccourse/posts/576601256643523/)[課程直播P2](https://www.facebook.com/ccckmit/videos/10158967200556893/)
+* [第十三週](week13.md) 
+* [第十四週](week14.md) 5月28日[課程直播](https://www.facebook.com/groups/ccccourse/posts/585244615779187)
