@@ -3,7 +3,7 @@
 | 週次/筆記連結 | 日期2021年 | 課程連結 | 標題 | 
 | :---: | ---: | --- | :---: |
 | [第一週](week1.md) | 2月26日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/528498778120438) | 簡介 前端與後端 |
-| [第二週](week2.md) | 3月5日  | [課程直播](https://www.facebook.com/groups/ccccourse/posts/532929797677336/) |
+| [第二週](week2.md) | 3月5日  | [課程直播](https://www.facebook.com/groups/ccccourse/posts/532929797677336/) | HTML + git |
 | [第三週](week3.md) | 3月12日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/537309870572662/) |
 | [第四週](week4.md) | 3月19日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/541659886804327/) |
 | [第五週](week5.md) | 3月26日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/545952456375070/) |
