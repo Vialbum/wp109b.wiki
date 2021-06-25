@@ -6,6 +6,7 @@
 | #id (通常僅一個) | #clsty |
 | .class | .cssty |
 | element.class | p.cssty |
+| element,element.... | p1, p2 |
 ```
 <!DOCTYPE html>
 <html>
