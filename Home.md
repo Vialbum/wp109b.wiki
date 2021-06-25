@@ -6,7 +6,7 @@
 | [第二週](week2.md) | 3月5日  | [課程直播](https://www.facebook.com/groups/ccccourse/posts/532929797677336/) | HTML + git |
 | [第三週](week3.md) | 3月12日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/537309870572662/) | CSS |
 | [第四週](week4.md) | 3月19日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/541659886804327/) | CSS |
-| [第五週](week5.md) | 3月26日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/545952456375070/) |
+| [第五週](week5.md) | 3月26日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/545952456375070/) | JavaScript |
 | 第六週 | 4月2日 | 假日 |
 | 第七週 | 4月9日 | 假日 |
 | [第八週](week8.md) | 4月16日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/558875595082756/) |
