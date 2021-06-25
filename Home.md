@@ -11,6 +11,6 @@
 * [第九週](week9.md) 4月23日[課程直播](https://www.facebook.com/groups/ccccourse/posts/563571497946499/)
 * [第十週](week10.md) 4月30日[課程直播](https://www.facebook.com/groups/ccccourse/posts/567915367512112/)
 * [第十一週](week11.md) 5月7日[課程直播](https://www.facebook.com/groups/ccccourse/posts/572265803743735/)
-* [第十二週](week12.md) 5月14日[課程直播P1](https://www.facebook.com/groups/ccccourse/posts/576601256643523/)[課程直播P2](https://www.facebook.com/ccckmit/videos/10158967200556893/)
+* [第十二週](week12.md) 5月14日[課程直播P1](https://www.facebook.com/groups/ccccourse/posts/576601256643523/)  [課程直播P2](https://www.facebook.com/ccckmit/videos/10158967200556893/)
 * [第十三週](week13.md) 
 * [第十四週](week14.md) 5月28日[課程直播](https://www.facebook.com/groups/ccccourse/posts/585244615779187)
