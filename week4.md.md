@@ -16,3 +16,11 @@
 | scroll | overflow:scroll | [scroll](https://www.w3schools.com/css/tryit.asp?filename=trycss_overflow_scroll) |
 | auto | overflow:auto | [auto](https://www.w3schools.com/css/tryit.asp?filename=trycss_overflow_auto) |
 | X-Y | Overflow-x/y:type | [X-Y](https://www.w3schools.com/css/tryit.asp?filename=trycss_overflow_xy) |
+
+## Float
+| type | Example | 範例程式 |
+| --- | --- | --- |
+| left/right | float:left/right | [left](https://www.w3schools.com/css/tryit.asp?filename=trycss_layout_float2)[right](https://www.w3schools.com/css/tryit.asp?filename=trycss_layout_float) |
+| no | float: none | [none](https://www.w3schools.com/css/tryit.asp?filename=trycss_layout_float_none) |
+| clear left/right | clear: left/right | [clear left/right](https://www.w3schools.com/css/tryit.asp?filename=trycss_layout_clear) |
+| clearfix (可自訂)| .clearfix{ overflow: auto; } | [auto](https://www.w3schools.com/css/tryit.asp?filename=trycss_layout_clearfix) [自訂](https://www.w3schools.com/css/tryit.asp?filename=trycss_layout_clearfix2) |
