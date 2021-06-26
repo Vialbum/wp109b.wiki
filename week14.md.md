@@ -11,7 +11,7 @@
 * [page](https://gitlab.com/ccc109/wp/-/blob/master/11-app/site/05-page/index.html) 用程式直接填檔案
 * [hash](https://gitlab.com/ccc109/wp/-/blob/master/11-app/site/06-hash/index.html) 比較弱的hash
 * [generalhash](https://gitlab.com/ccc109/wp/-/blob/master/11-app/site/07-generalhash/index.html) hash精簡版
-* [beautybutton](https://gitlab.com/ccc109/wp/-/blob/master/11-app/site/08-beautybutton/index.html) 讓按鈕比較好看
-* [chart](https://gitlab.com/ccc109/wp/-/blob/master/11-app/site/09-chart/index.html) 這個圖表引用外部資源
+* [beautybutton](https://gitlab.com/ccc109/wp/-/blob/master/11-app/site/08-beautybutton/index.html) 使按鈕比較好看
+* [chart](https://gitlab.com/ccc109/wp/-/blob/master/11-app/site/09-chart/index.html) 圖表引用外部資源
 * [map](https://gitlab.com/ccc109/wp/-/blob/master/11-app/site/10-map/index.html)套用地圖功能
 * fetch 需伺服端
