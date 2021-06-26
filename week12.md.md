@@ -2,21 +2,21 @@
 
 ## JavaScript Window
 ```
-* window.innerHeight : 內部高度
-* window.innerWidth :內部寬度
-* window.open() : 開新視窗
-* window.close() : 關視窗
-* window.moveTo() : 切到某個視窗
-* window.resizeTo() : 視窗重新設定大小
+window.innerHeight : 內部高度
+window.innerWidth :內部寬度
+window.open() : 開新視窗
+window.close() : 關視窗
+window.moveTo() : 切到某個視窗
+window.resizeTo() : 視窗重新設定大小
 ```
 ## JavaScript Window Screen
 ```
-* screen.width 螢幕寬度（以像素為單位）
-* screen.height 螢幕高度
-* screen.availWidth 螢幕寬度，減去Windows任務欄之類的界面功能
-* screen.availHeight螢幕高度，減去Windows任務欄之類的界面功能
-* screen.colorDepth 色彩深度
-* screen.pixelDepth 像素深度
+screen.width 螢幕寬度（以像素為單位）
+screen.height 螢幕高度
+screen.availWidth 螢幕寬度，減去Windows任務欄之類的界面功能
+screen.availHeight螢幕高度，減去Windows任務欄之類的界面功能
+screen.colorDepth 色彩深度
+screen.pixelDepth 像素深度
 ```
 ## JavaScript Window Location
 ```
