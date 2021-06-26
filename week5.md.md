@@ -35,7 +35,7 @@ document.getElementById("demo").innerHTML = 5 + 6;
 </html> 
 ```
 
-##Window.Alert
+## Window.Alert
 ```
 <!DOCTYPE html>
 <html>
