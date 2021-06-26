@@ -34,3 +34,23 @@ document.getElementById("demo").innerHTML = 5 + 6;
 </body>
 </html> 
 ```
+
+##Window.Alert
+```
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>My First Web Page</h2>
+<p>My First Paragraph.</p>
+
+<script>
+</script>
+
+<button onclick="window.alert(5+6);">
+alert
+</button>
+
+</body>
+</html> 
+```
