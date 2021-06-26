@@ -9,7 +9,7 @@ window.close() : 關視窗
 window.moveTo() : 切到某個視窗
 window.resizeTo() : 視窗重新設定大小
 ```
-## JavaScript Window Screen
+## [JavaScript Window Screen](https://www.w3schools.com/js/js_window_screen.asp)
 ```
 screen.width 螢幕寬度（以像素為單位）
 screen.height 螢幕高度
@@ -18,7 +18,7 @@ screen.availHeight螢幕高度，減去Windows任務欄之類的界面功能
 screen.colorDepth 色彩深度
 screen.pixelDepth 像素深度
 ```
-## JavaScript Window Location
+## [JavaScript Window Location](https://www.w3schools.com/js/js_window_location.asp)
 ```
 window.location.href : 指的是當前網址
 window.location.hostname : 指的是主網址
