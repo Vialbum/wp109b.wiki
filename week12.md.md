@@ -1,6 +1,6 @@
 # 第十二週筆記
 
-## JavaScript Window
+## [JavaScript Window](https://www.w3schools.com/js/js_window.asp)
 ```
 window.innerHeight : 內部高度
 window.innerWidth :內部寬度
