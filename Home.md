@@ -17,6 +17,6 @@
 | [第十三週](week13.md) | 5月21日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/580683726235276/) | 應用範例解析 |
 | [第十四週](week14.md) | 5月28日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/585244615779187) | 網站佈局 |
 | [第十五週](week15.md) | 6月4日  | [課程直播](https://www.facebook.com/groups/ccccourse/posts/589765248660457/) | 補充 CSS 與應用 |
-| [第十六週](week16.md) | 6月11日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/594203484883300)　|
+| [第十六週](week16.md) | 6月11日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/594203484883300)　| W3School : How To |
 | [第十七週](week17.md) | 6月18日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/598143187822663/) |
 | 第十八週 | 6月25日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/602225330747782) |
