@@ -9,7 +9,7 @@
 | [第五週](week5.md) | 3月26日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/545952456375070/) | JavaScript |
 | 第六週 | 4月2日 | 假日 |
 | 第七週 | 4月9日 | 假日 |
-| [第八週](week8.md) | 4月16日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/558875595082756/) |
+| [第八週](week8.md) | 4月16日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/558875595082756/) | JavaScript 基礎 + deno |
 | [第九週](week9.md) | 4月23日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/563571497946499/) |
 | [第十週](week10.md) | 4月30日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/567915367512112/) |
 | [第十一週](week11.md) | 5月7日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/572265803743735/) |
