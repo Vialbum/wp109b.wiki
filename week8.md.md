@@ -2,6 +2,7 @@
 
 ## JavaScript 基礎練習
 ```
+基本概念
 console.log("");  就是等於C裡面的printf("");
 變數一律採用var
 ```
