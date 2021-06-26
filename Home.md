@@ -19,4 +19,4 @@
 | [第十五週](week15.md) | 6月4日  | [課程直播](https://www.facebook.com/groups/ccccourse/posts/589765248660457/) | 補充 CSS 與應用 |
 | [第十六週](week16.md) | 6月11日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/594203484883300)　| W3School : How To |
 | [第十七週](week17.md) | 6月18日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/598143187822663/) | 期末補充與作業繳交注意事項 |
-| 第十八週 | 6月25日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/602225330747782) | 介紹110課程及未來走向 |
+| 第十八週 | 6月25日 | [課程直播](https://www.facebook.com/groups/ccccourse/posts/602225330747782)(後續改以google meet 無留檔) | 介紹110課程及未來走向 |
